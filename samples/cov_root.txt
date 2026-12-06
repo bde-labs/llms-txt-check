@@ -1,0 +1,7 @@
+# Root documentation
+
+> A useful guide to these files.
+
+## Files
+
+- [Index](index.md)

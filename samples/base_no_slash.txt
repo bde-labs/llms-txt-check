@@ -1,0 +1,9 @@
+# Example documentation
+
+> A useful guide.
+
+Base URL: https://example.com/docs
+
+## Guides
+
+- [Page](page.html.md)

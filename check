@@ -1,0 +1,26 @@
+#!/bin/sh
+set -eu
+export PYTHONDONTWRITEBYTECODE=1
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+python3 -B - <<'PY'
+import subprocess
+import sys
+from pathlib import Path
+import tempfile
+for name, status in [('clean', 0), ('coverage', 0), ('errors', 1)]:
+    result = subprocess.run([sys.executable, '-B', '-m', 'llms_txt_check', 'samples/manifest_' + name + '.json'], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    if result.returncode != status or result.stdout != Path('samples/expected_' + name + '.txt').read_bytes():
+        raise SystemExit('sample mismatch: ' + name)
+# Invalid UTF-8 input is generated at runtime; the export scanner rejects non-UTF-8 files.
+with tempfile.TemporaryDirectory() as tmp:
+    Path(tmp, 'bad_utf8.txt').write_bytes(b'\xff\xfe# Bad\x00\n')
+    Path(tmp, 'manifest_bad_utf8.json').write_text('[{"path":"bad_utf8.txt"}]')
+    result = subprocess.run([sys.executable, '-B', '-m', 'llms_txt_check', str(Path(tmp, 'manifest_bad_utf8.json'))], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    if result.returncode != 2 or result.stdout != b'':
+        raise SystemExit('sample mismatch: bad_utf8')
+PY
+if [ -n "$(find . -type d -name __pycache__ -print)" ]; then
+    echo 'unexpected __pycache__ directory' >&2
+    exit 1
+fi

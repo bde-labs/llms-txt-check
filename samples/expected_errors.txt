@@ -1,0 +1,18 @@
+relative_fetched.txt 7 resolved-link info: a.md -> https://ex.example/docs/a.md
+relative_fetched.txt 8 resolved-link info: ../b.md -> https://ex.example/b.md
+relative_fetched.txt 0 summary info: sections=1 links=2
+relative_fetched.txt lighthouse-13.6: not-seen
+relative_fetched.txt 7 unresolvable-relative error: relative link "a.md" requires Base URL or fetched_from
+relative_fetched.txt 8 unresolvable-relative error: relative link "../b.md" requires Base URL or fetched_from
+relative_fetched.txt 0 summary info: sections=1 links=2
+relative_fetched.txt lighthouse-13.6: pass
+missing_h1.txt 1 missing-h1 error: file is missing a required H1 heading
+missing_h1.txt 0 summary info: sections=0 links=0
+missing_h1.txt lighthouse-13.6: fail (missing-h1, missing-links, too-short)
+h1_not_first.txt 1 h1-not-first error: first non-blank line must be an H1 heading
+h1_not_first.txt 0 summary info: sections=0 links=0
+h1_not_first.txt lighthouse-13.6: pass
+multiple_h1.txt 5 multiple-h1 error: file must contain only one H1 heading
+multiple_h1.txt 9 resolved-link info: https://ex.example/a.md -> https://ex.example/a.md
+multiple_h1.txt 0 summary info: sections=1 links=1
+multiple_h1.txt lighthouse-13.6: pass
