@@ -1,0 +1,21 @@
+﻿# Example Site
+
+> A guide to the site.
+
+Base URL: https://example.com/docs/
+
+Details about the documentation.
+
+### More detail
+
+A helpful overview.
+
+## Guides
+
+A summary of available guides.
+
+- [Page](page.html.md)
+
+## External
+
+- [Guide](https://other.example/guide.md)

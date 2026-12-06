@@ -1,0 +1,8 @@
+# Example documentation
+
+> A useful guide to these files.
+
+## Files
+
+- [A](a.md)
+- [B](../b.md)

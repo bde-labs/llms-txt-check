@@ -1,0 +1,1 @@
+[{"path":"cov_root.txt","fetched_from":"https://ex.example/llms.txt","page_urls":["https://ex.example/docs/api/x.html","https://ex.example/docsets/y.html","https://ex.example/docs/"]},{"path":"cov_docs.txt","fetched_from":"https://ex.example/docs/llms.txt"}]

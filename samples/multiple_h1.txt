@@ -1,0 +1,9 @@
+# Example documentation
+
+> A useful guide.
+
+# Another title
+
+## Files
+
+- [A](https://ex.example/a.md)

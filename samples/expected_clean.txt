@@ -1,0 +1,21 @@
+v21_example.txt 17 resolved-link info: page.html.md -> https://example.com/docs/page.html.md
+v21_example.txt 21 resolved-link info: https://other.example/guide.md -> https://other.example/guide.md
+v21_example.txt 0 summary info: sections=2 links=2
+v21_example.txt lighthouse-13.6: pass
+v21_example_bom.txt 1 bom-present info: leading UTF-8 BOM stripped
+v21_example_bom.txt 17 resolved-link info: page.html.md -> https://example.com/docs/page.html.md
+v21_example_bom.txt 21 resolved-link info: https://other.example/guide.md -> https://other.example/guide.md
+v21_example_bom.txt 0 summary info: sections=2 links=2
+v21_example_bom.txt lighthouse-13.6: pass
+base_no_slash.txt 9 resolved-link info: page.html.md -> https://example.com/docs/page.html.md
+base_no_slash.txt 0 summary info: sections=1 links=1
+base_no_slash.txt lighthouse-13.6: pass
+file_list_traps.txt 8 list-item-not-link warn: file-list item is not a markdown link
+file_list_traps.txt 10 optional-section-legacy info: ## Optional has no special meaning since v2
+file_list_traps.txt 7 resolved-link info: https://ex.example/a_(b).md -> https://ex.example/a_(b).md
+file_list_traps.txt 12 resolved-link info: https://ex.example/extra.md -> https://ex.example/extra.md
+file_list_traps.txt 0 summary info: sections=2 links=2
+file_list_traps.txt lighthouse-13.6: pass
+tiny_49.txt 7 resolved-link info: https://e.example/a.md -> https://e.example/a.md
+tiny_49.txt 0 summary info: sections=1 links=1
+tiny_49.txt lighthouse-13.6: fail (too-short)

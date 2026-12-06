@@ -1,0 +1,9 @@
+cov_root.txt 7 resolved-link info: index.md -> https://ex.example/index.md
+cov_root.txt 0 summary info: sections=1 links=1
+cov_root.txt 0 coverage info: https://ex.example/docs/api/x.html -> https://ex.example/docs/llms.txt (md: https://ex.example/docs/api/x.html.md, https://ex.example/docs/api/x.md)
+cov_root.txt 0 coverage info: https://ex.example/docsets/y.html -> https://ex.example/llms.txt (md: https://ex.example/docsets/y.html.md, https://ex.example/docsets/y.md)
+cov_root.txt 0 coverage info: https://ex.example/docs/ -> https://ex.example/docs/llms.txt (md: https://ex.example/docs/index.html.md, https://ex.example/docs/index.md)
+cov_root.txt lighthouse-13.6: pass
+cov_docs.txt 7 resolved-link info: api/x.md -> https://ex.example/docs/api/x.md
+cov_docs.txt 0 summary info: sections=1 links=1
+cov_docs.txt lighthouse-13.6: not-seen

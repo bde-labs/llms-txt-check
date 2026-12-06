@@ -1,0 +1,12 @@
+# Example documentation
+
+> A useful guide to these files.
+
+## Files
+
+- [A](https://ex.example/a_(b).md)
+- plain text item
+
+## Optional
+
+- [Extra](https://ex.example/extra.md)
